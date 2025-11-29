@@ -1310,14 +1310,15 @@
                 bubbles: [
                     { type: 'hpf', startFreq: 80, endFreq: 120, text: 'HPF:不要な低音', margin: '60px' },
                     { type: 'cut', startFreq: 200, endFreq: 400, text: 'Cut:モコモコ感', margin: '100px' },
-                    { type: 'boost', startFreq: 2000, endFreq: 4000, text: 'Boost:歌詞の輪郭', margin: '50px' },
-                    { type: 'cut', startFreq: 5000, endFreq: 8000, text: 'Caution:歯擦音(サ行)', margin: '60px' }
+                    { type: 'hpf', startFreq: 700, endFreq: 1200, text: '手を加えないほうがいい部分', margin: '60px' },
+                    { type: 'boost', startFreq: 1500, endFreq: 4000, text: 'Boost:歌詞の輪郭、美味しいところ', margin: '50px' },
+                    { type: 'cut', startFreq: 4000, endFreq: 8000, text: 'Caution:歯擦音(サ行)', margin: '60px' }
                 ],
                 details: [
                     { range: '80-120Hz', char: '吹かれ音、足音、不要な低音', action: '<strong>HPF (Low Cut):</strong> 必ず入れる。近接効果で低音が出過ぎる場合は120-150Hzまで上げることもある。' },
                     { range: '200-400Hz', char: '「モコモコ」した成分、濁りの原因 (Mud)', action: '<strong>Cut (-1.5~3dB):</strong> 透明感を出すために少し削るポイント。削りすぎると声が細くなるので注意。' },
                     { range: '2k-4kHz', char: '<strong>「おいしい帯域」</strong>、歌詞の輪郭、張り', action: '<strong>Boost (+1.5~3dB):</strong> 「ハイを上げて」と言われたらこの辺り(2.5kHz)を突く。ギターと被る場合はギター側を削る。' },
-                    { range: '5k-8kHz', char: 'プレゼンス、歯擦音(サ行)、空気感', action: '<strong>Caution:</strong> サ行が痛い場合は7kHz付近を狭くカット。抜けを良くしたい場合は4kHzを少し足す。' }
+                    { range: '4k-8kHz', char: 'プレゼンス、歯擦音(サ行)、空気感', action: '<strong>Caution:</strong> サ行が痛い場合は7kHz付近を狭くカット。抜けを良くしたい場合は4kHzを少し足す。' }
                 ]
             },
             kick: {
@@ -1355,10 +1356,10 @@
                 icon: '📀',
                 desc: '「チッチッ」というリズムの刻み。低域は全く不要。高域のアタックと切れ味を出す。',
                 bubbles: [
-                    { type: 'hpf', startFreq: 100, endFreq: 300, text: 'HPF: 不要帯域', margin: '100px' },
+                    { type: 'hpf', startFreq: 100, endFreq: 300, text: 'HPF: 不要帯域', margin: '60px' },
                     { type: 'cut', startFreq: 800, endFreq: 1200, text: 'Cut: スネア被り', margin: '60px' },
                     { type: 'boost', startFreq: 6000, endFreq: 8000, text: 'Boost: チップ音(刻み)', margin: '50px' },
-                    { type: 'boost', startFreq: 10000, endFreq: 14000, text: 'Boost: シズル感', margin: '80px' }
+                    { type: 'boost', startFreq: 10000, endFreq: 14000, text: 'Boost: シズル感', margin: '100px' }
                 ],
                 details: [
                     { range: '100-300Hz', char: '不要な低音・スネア被り', action: '<strong>HPF:</strong> 100-300Hzまで入れてスネアの太さと被らないようにする。' },
@@ -1404,12 +1405,14 @@
                 bubbles: [
                     { type: 'hpf', startFreq: 30, endFreq: 50, text: 'HPF:超低域カット', margin: '60px' },
                     { type: 'boost', startFreq: 100, endFreq: 200, text: 'Boost:音程感', margin: '50px' },
-                    { type: 'boost', startFreq: 700, endFreq: 1200, text: 'Boost:指弾きの輪郭', margin: '80px' }
+                    { type: 'boost', startFreq: 700, endFreq: 1200, text: 'Boost:指弾きの輪郭', margin: '80px' },
+                    { type: 'hpf', startFreq: 2000, endFreq: 4000, text: '弦やフレットの金属音', margin: '50px' }
                 ],
                 details: [
                     { range: '30-50Hz', char: '不要な振動、エネルギーロス', action: '<strong>HPF:</strong> 基本的にカットして、アンプのパワーを有効帯域に回す。' },
                     { range: '100-200Hz', char: '音程感、太さ', action: '<strong>Boost/Cut:</strong> キックが60Hzならベースはここを出す。逆にキックが80Hzなら100Hz付近は譲る(棲み分け)。' },
-                    { range: '700-1.2kHz', char: '指のアタック、「ゴリッ」とした成分', action: '<strong>Boost:</strong> バンドで埋もれて聞こえない時は、音量より先にここを少し上げるとラインが見える。' }
+                    { range: '700-1.2kHz', char: '指のアタック、「ゴリッ」とした成分', action: '<strong>Boost:</strong> バンドで埋もれて聞こえない時は、音量より先にここを少し上げるとラインが見える。' },
+                    { range: '700-1.2kHz', char: '弦やフレットの金属音に関わる高音域。', action: '<strong>Boost:</strong> 音の輪郭がはっきりとしており、上げ過ぎると弦がフレットにぶつかる音なども拾ってキンキンとした耳障りなサウンドになりやすいが上手く活用すればスラップの音色などを効果的に変えることができる。ボーカルの倍音が重なってくる音域でもある。' }
                 ]
             },
             guitar: {
@@ -1419,13 +1422,14 @@
                 bubbles: [
                     { type: 'hpf', startFreq: 80, endFreq: 120, text: 'HPF:ベースに譲る', margin: '60px' },
                     { type: 'cut', startFreq: 200, endFreq: 500, text: 'Cut:泥(Mud)/被り', margin: '100px' },
-                    { type: 'cut', startFreq: 2000, endFreq: 3000, text: 'Cut:ボーカルに譲る', margin: '120px' }
+                    { type: 'cut', startFreq: 1800, endFreq: 3200, text: 'Cut:ボーカルに譲る', margin: '100px' },
+                    { type: 'cut', startFreq: 3300, endFreq: 6000, text: 'Caution:耳に痛い成分', margin: '50px' }
                 ],
                 details: [
                     { range: '100Hz以下', char: 'ベースとの被り', action: '<strong>HPF:</strong> バンドでは不要。ベースのためにスペースを空ける。' },
-                    { range: '200-500Hz', char: '太さでもあるが、篭もりの原因', action: '<strong>Cut:</strong> ここを整理すると一気にミックスが晴れる。-3dB程度を目安に。' },
+                    { range: '200-500Hz', char: '太さでもあるが、篭もりの原因', action: '<strong>Cut:</strong> ここを整理すると一気にミックスが晴れる。-3dB程度を目安に。ただし中低域を削りすぎると音が薄く力強さを欠く' },
                     { range: '2k-3kHz', char: 'エッジ、ボーカルの芯', action: '<strong>Cut:</strong> ボーカルの歌詞が聞き取れない時は、ギターのここを少し下げる（譲り合い）。' },
-                    { range: '3k-4kHz', char: '耳に痛い成分', action: '<strong>Cut:</strong> 音量を上げると耳障りな場合、ここをピンポイントで削る。' }
+                    { range: '3k-4kHz', char: '耳に痛い成分', action: '<strong>Caution:</strong> 音量を上げると耳障りな場合、ここをピンポイントで削る。人の耳が一番敏感な帯域' }
                 ]
             },
             twin_guitar: {
