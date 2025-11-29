@@ -1343,12 +1343,14 @@
                 bubbles: [
                     { type: 'boost', startFreq: 150, endFreq: 250, text: 'Boost:ボディ(太さ)', margin: '50px' },
                     { type: 'cut', startFreq: 400, endFreq: 600, text: 'Cut:段ボール音', margin: '100px' },
-                    { type: 'boost', startFreq: 3000, endFreq: 8000, text: 'Boost:スナッピー(抜け)', margin: '80px' }
+                    { type: 'cut', startFreq: 1000, endFreq: 3000, text: 'Cut:アタック音', margin: '100px' },
+                    { type: 'boost', startFreq: 5000, endFreq: 8000, text: 'Boost:スナッピー(抜け)', margin: '80px' }
                 ],
                 details: [
                     { range: '150-250Hz', char: '胴鳴り、太さ、パワー感', action: '<strong>Boost:</strong> 線が細い場合に少し足す。上げすぎると他の低音楽器と干渉して濁る。' },
                     { range: '400-600Hz', char: '「ポコポコ」した段ボール音', action: '<strong>Cut:</strong> 安っぽい響きになりがちな帯域。ここを削るとスッキリする。' },
-                    { range: '3k-8kHz', char: 'スナッピーの響き、アタック', action: '<strong>Boost:</strong> 5kHz付近を足すと抜けが良くなる。ボーカルと被る1-2kHzは避けるか少し引く。' }
+                    { range: '1kHz-6kHzHz', char: 'アタック音', action: '<strong>Cut:</strong> スネアはボーカルのフォーカス帯域とかぶりやすいため、ボーカル優先のミックスではスネアのその辺りを軽く削ることがある。ただしリズムの芯なので存在感は残す必要あり' },
+                    { range: '3k-8kHz', char: 'スナッピーの響き', action: '<strong>Boost:</strong> 5kHz付近を足すと抜けが良くなる。ボーカルと被る1-2kHzは避けるか少し引く。' }
                 ]
             },
             hihat: {
@@ -1412,7 +1414,7 @@
                     { range: '30-50Hz', char: '不要な振動、エネルギーロス', action: '<strong>HPF:</strong> 基本的にカットして、アンプのパワーを有効帯域に回す。' },
                     { range: '100-200Hz', char: '音程感、太さ', action: '<strong>Boost/Cut:</strong> キックが60Hzならベースはここを出す。逆にキックが80Hzなら100Hz付近は譲る(棲み分け)。' },
                     { range: '700-1.2kHz', char: '指のアタック、「ゴリッ」とした成分', action: '<strong>Boost:</strong> バンドで埋もれて聞こえない時は、音量より先にここを少し上げるとラインが見える。' },
-                    { range: '700-1.2kHz', char: '弦やフレットの金属音に関わる高音域。', action: '<strong>Boost:</strong> 音の輪郭がはっきりとしており、上げ過ぎると弦がフレットにぶつかる音なども拾ってキンキンとした耳障りなサウンドになりやすいが上手く活用すればスラップの音色などを効果的に変えることができる。ボーカルの倍音が重なってくる音域でもある。' }
+                    { range: '2.0-4.0kHz', char: '弦やフレットの金属音に関わる高音域。', action: '<strong>Boost:</strong> 音の輪郭がはっきりとしており、上げ過ぎると弦がフレットにぶつかる音なども拾ってキンキンとした耳障りなサウンドになりやすいが上手く活用すればスラップの音色などを効果的に変えることができる。ボーカルの倍音が重なってくる音域でもある。' }
                 ]
             },
             guitar: {
